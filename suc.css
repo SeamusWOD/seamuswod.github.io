@@ -152,6 +152,18 @@
         background-color: red;
       }
 
+  .DetailsCol {
+    column-count: 3;
+    padding: 1vw 3.5%;
+    margin-bottom: -2vw;
+  }
+
+  .DetailsCol p {
+    margin-top: 0px;
+    line-height: 1.6;
+    padding: 0px 5%
+  }
+
   .CVSkillsCol {
     column-count: 3;
     column-gap: 1vw;
